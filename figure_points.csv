@@ -1,0 +1,22 @@
+element,x_px,y_px,time_s,value
+Vout pulse,1555.5,1288.0,10.897,5.00
+Vout pulse,1564.5,1288.0,11.021,5.00
+Vout pulse,1573.5,1288.0,11.144,5.00
+Vout pulse,1582.5,1288.0,11.267,5.00
+Vout pulse,1589.5,1288.0,11.363,5.00
+Vout pulse,1598.5,1288.0,11.486,5.00
+Vout baseline line,,,,-0.17 to 0.13
+EPSC trace 1 (teal) spike tops,1379.8,1147.0,6.586,204.7
+EPSC trace 1 (teal) spike tops,1388.4,1141.0,6.703,218.8
+EPSC trace 1 (teal) spike tops,1396.9,1138.0,6.821,225.9
+EPSC trace 1 (teal) spike tops,1405.5,1136.0,6.938,230.6
+EPSC trace 1 (teal) spike tops,1414.0,1136.0,7.055,230.6
+EPSC trace 1 (teal) spike tops,1422.6,1135.0,7.172,232.9
+EPSC trace 1 (teal) spike tops,1431.5,1134.0,7.294,235.3
+EPSC trace 2 (orange) spike tops,1547.2,1057.0,10.783,416.5
+EPSC trace 2 (orange) spike tops,1556.1,1032.0,10.906,475.3
+EPSC trace 2 (orange) spike tops,1565.1,1019.0,11.028,505.9
+EPSC trace 2 (orange) spike tops,1574.0,1010.0,11.151,527.1
+EPSC trace 2 (orange) spike tops,1582.9,1004.0,11.273,541.2
+EPSC trace 2 (orange) spike tops,1589.9,998.0,11.369,555.3
+EPSC trace 2 (orange) spike tops,1598.8,994.0,11.491,564.7
