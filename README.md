@@ -248,6 +248,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference for each of the 119 `Vout` cells |
 | `checks.py` | consistency checks that need no generator |
 | `make_overlays.py` | reads the published Fig. 3d, writes `figure_points.csv`, `figure_comparison.csv` and the replot |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_points.csv`, `figure_comparison.csv` | marks measured on the published panel, and their agreement with the file |
 | `overlays/figure_3d_replot.png` | the file's values replotted with the measured positions |
 | `screen/other_source_data_files.csv` | rngdetect screen of the other 41 files of the source-data archive |
@@ -261,7 +262,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui replay.m
-python make_overlays.py   # needs sources/10.1038--s41467-024-55670-4.pdf (the article PDF, PMC11742687)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
